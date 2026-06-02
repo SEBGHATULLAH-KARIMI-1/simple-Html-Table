@@ -1,0 +1,146 @@
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+h1{
+   text-align: center;
+}
+        .table-container {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+            overflow-x: auto;
+            width: 100%;
+            max-width: 1100px;
+            transition: all 0.3s ease;
+        }
+
+        /* جدول اصلی */
+
+        .responsive-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            min-width: 500px;
+        }
+
+        /* هدر جدول */
+        
+        .responsive-table thead tr {
+            background: linear-gradient(120deg, #1e293b, #0f172a);
+            color: white;
+            border-bottom: 3px solid #f59e0b;
+        }
+
+        .responsive-table th {
+            padding: 1.2rem 1rem;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-size: 1rem;
+        }
+
+        /* سلول‌های بدنه */
+        .responsive-table td {
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        
+        .responsive-table tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        
+        .responsive-table tbody tr:hover {
+            background-color: #fef9e3;
+            transition: 0.2s;
+            cursor: default;
+        }
+
+        /* استایل خاص برای ستون views/clicks */
+        .responsive-table td:nth-child(2),
+        .responsive-table td:nth-child(3) {
+            font-weight: 600;
+            color: #0f3b5c;
+        }
+
+       
+        .love-badge {
+            text-align: center;
+            padding: 1rem 1rem 1.2rem;
+            font-size: 0.85rem;
+            border-top: 1px solid #e2e8f0;
+            background: #fefce8;
+            border-radius: 0 0 1.5rem 1.5rem;
+            color: #334155;
+        }
+
+        .love-badge a {
+            color: #b91c1c;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .love-badge a:hover {
+            color: #f97316;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+
+            .responsive-table th,
+            .responsive-table td {
+                padding: 0.75rem 0.5rem;
+                font-size: 0.85rem;
+            }
+
+            .love-badge {
+                font-size: 0.75rem;
+            }
+        }
+
+       
+        .table-container::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .table-container::-webkit-scrollbar-track {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+
+        .table-container::-webkit-scrollbar-thumb {
+            background: #f59e0b;
+            border-radius: 10px;
+        }
+
+
+
+
+
+
+
+
+
+
+
